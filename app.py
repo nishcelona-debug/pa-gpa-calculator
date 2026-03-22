@@ -2,6 +2,13 @@ import streamlit as st
 
 st.set_page_config(page_title="PA GPA Calculator", layout="centered")
 
+st.markdown("""
+    <style>
+        header {visibility: hidden;}
+        .stDeployButton {display:none;}
+    </style>
+""", unsafe_allow_html=True)
+
 # -----------------------------
 # Semester course setup
 # -----------------------------
